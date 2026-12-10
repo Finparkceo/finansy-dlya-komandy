@@ -496,7 +496,7 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
     var btn = this;
     if (!window.html2canvas) { btn.textContent = "Не удалось загрузить — сделайте скриншот"; return; }
     btn.textContent = "Готовлю картинку…";
-    html2canvas(document.getElementById("cert"), { scale: 2, backgroundColor: null }).then(function (canvas) {
+    html2canvas(document.getElementById("cert"), { scale: 2, onclone: function (d) { var e = d.getElementById("cert"); e.style.boxShadow = "none"; e.style.borderRadius = "0"; } }).then(function (canvas) {
       var a = document.createElement("a");
       a.download = "Сертификат Finpark — " + (cName.value.trim() || "сотрудник") + ".png";
       a.href = canvas.toDataURL("image/png"); a.click();
