@@ -5,4 +5,5 @@
 
 - Страница: `index.html`, фото в `img/`.
 - Калькулятор и кнопки ведут в WhatsApp Finpark — номер в `WA_NUMBER`, цены в `PRICES` внизу `index.html`.
+- Конструктор сертификатов для отдела продаж: `sertifikat/index.html` (не в поиске, noindex).
 - Размещение: GitHub Pages из ветки `main`. Изменения — только через Pull Request.

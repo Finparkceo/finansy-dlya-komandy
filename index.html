@@ -147,14 +147,6 @@ p{margin:0}
 .emp-item p{color:var(--muted);font-size:16px}
 /* Сертификат */
 .cert-sec{background:var(--navy-2)}
-.cert-tools{display:flex;flex-wrap:wrap;gap:16px 20px;margin-top:28px;align-items:flex-end}
-.field{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1 1 220px}
-.field label,.flabel{font-family:var(--display);font-weight:700;font-size:14px}
-.field input{height:48px;border-radius:12px;border:2px solid rgba(255,255,255,.25);background:var(--navy);color:var(--ink);font:inherit;font-size:17px;padding:0 14px;min-width:0}
-.field input:focus{border-color:var(--green)}
-.seg{display:flex;border:2px solid rgba(255,255,255,.25);border-radius:12px;overflow:hidden;height:48px}
-.seg button{flex:1;border:0;background:transparent;color:var(--ink);font-family:var(--display);font-weight:700;font-size:15px;cursor:pointer;padding:0 16px}
-.seg button[aria-pressed="true"]{background:var(--green);color:var(--navy)}
 .cert-wrap{margin-top:28px;overflow-x:auto;padding-bottom:6px}
 .cert{--paper:#fffdf6;--cink:#1b2560;width:100%;max-width:880px;margin:0 auto;aspect-ratio:1.414/1;background:var(--paper);color:var(--cink);padding:18px;border-radius:6px;box-shadow:0 30px 70px -25px rgba(0,0,0,.7);container-type:inline-size}
 .cert-in{height:100%;border:3px double var(--cink);padding:4.5cqw 6cqw;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;background:radial-gradient(circle at 100% 0,rgba(63,201,58,.12),transparent 30%),radial-gradient(circle at 0 100%,rgba(200,16,46,.08),transparent 30%)}
@@ -175,7 +167,6 @@ p{margin:0}
 .sign-role{font-size:1.45cqw;opacity:.75}
 .seal{width:11cqw;height:11cqw;border-radius:50%;background:#2ea82a;color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:2.1cqw;line-height:1.05;text-align:center;box-shadow:0 0 0 .6cqw var(--paper),0 0 0 .9cqw #2ea82a;transform:rotate(-12deg)}
 .seal small{font-size:1.4cqw;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
-.cert-actions{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:24px}
 footer{padding-block:28px;color:var(--muted);font-size:14px}
 .sticky{display:none}
 
@@ -331,32 +322,22 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
   <div class="wrap">
     <div class="eyebrow">Подарочный сертификат</div>
     <h2>Каждый сотрудник получает именной сертификат</h2>
-    <p class="muted" style="margin-top:12px;max-width:40em;font-size:18px">Его можно вручить на новогоднем корпоративе или отправить в WhatsApp. Впишите имя и название компании — посмотрите, как он будет выглядеть.</p>
-    <div class="cert-tools">
-      <div class="field"><label for="c-name">Имя сотрудника</label><input id="c-name" type="text" value="Айгерим" maxlength="40" autocomplete="off"></div>
-      <div class="field"><label for="c-company">От кого</label><input id="c-company" type="text" value="Команда «Ваша компания»" maxlength="50" autocomplete="off"></div>
-      <div class="field"><span class="flabel">Формат</span>
-        <div class="seg" role="group" aria-label="Формат обучения">
-          <button type="button" class="c-fmt" data-f="online" aria-pressed="true">Онлайн</button>
-          <button type="button" class="c-fmt" data-f="offline" aria-pressed="false">Офлайн</button>
-        </div>
-      </div>
-    </div>
+    <p class="muted" style="margin-top:12px;max-width:40em;font-size:18px">Его можно вручить на новогоднем корпоративе или отправить сотруднику в WhatsApp.</p>
     <div class="cert-wrap">
       <div class="cert" id="cert">
         <div class="cert-in">
           <div class="cert-top">
             <span class="cert-brand">Finpark</span>
-            <span class="cert-no" id="c-no">№ 2027-0001</span>
+            <span class="cert-no">№ 2027-0001</span>
           </div>
           <div class="cert-kind">Подарочный сертификат</div>
           <div class="cert-for">настоящий сертификат подтверждает, что</div>
-          <div class="cert-name" id="c-name-out">Айгерим</div>
+          <div class="cert-name">Айгерим</div>
           <div class="cert-text">проходит обучение</div>
           <div class="cert-course">«Деньги под контролем»</div>
           <div class="cert-sub">личные финансы и финансы бизнеса простым языком</div>
-          <div class="cert-fmt" id="c-fmt-out">Онлайн-курс в записи · 4 блока</div>
-          <div class="cert-gift">С Новым 2027 годом! Подарок от: <b id="c-company-out">Команда «Ваша компания»</b></div>
+          <div class="cert-fmt">Онлайн-курс в записи · 4 блока</div>
+          <div class="cert-gift">С Новым 2027 годом! Подарок от: <b>Команда «Ваша компания»</b></div>
           <div class="cert-bottom">
             <div class="sign"><span class="sign-name">Жулдыз Шанайбаева</span><span class="sign-role">автор курса, ACCA 1-е место в Казахстане</span></div>
             <div class="seal" aria-hidden="true"><span><small>подарок</small><br>2027</span></div>
@@ -364,10 +345,7 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
         </div>
       </div>
     </div>
-    <div class="cert-actions">
-      <button type="button" class="btn ghost" id="c-download">Скачать картинку сертификата</button>
-      <span class="muted" style="font-size:15px">Это пример. Сертификаты на всю команду подготовим после заявки.</span>
-    </div>
+    <p class="note">Это пример. Именные сертификаты на всю команду подготовим после заявки.</p>
   </div>
 </section>
 
@@ -479,36 +457,6 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
   people.addEventListener("blur", function () { people.value = Math.max(1, Math.min(500, parseInt(people.value, 10) || 1)); update(); });
   document.querySelectorAll('input[name="fmt"]').forEach(function (r) { r.addEventListener("change", update); });
   update();
-
-  // Сертификат
-  var cName = document.getElementById("c-name"), cCompany = document.getElementById("c-company"), cFmt = "online";
-  var FMT_TEXT = { online: "Онлайн-курс в записи · 4 блока", offline: "Офлайн-интенсив в Астане · январь 2027" };
-  function cert() {
-    document.getElementById("c-name-out").textContent = cName.value.trim() || "Имя сотрудника";
-    document.getElementById("c-company-out").textContent = cCompany.value.trim() || "Ваша компания";
-    document.getElementById("c-fmt-out").textContent = FMT_TEXT[cFmt];
-  }
-  cName.addEventListener("input", cert); cCompany.addEventListener("input", cert);
-  document.querySelectorAll(".c-fmt").forEach(function (b) {
-    b.onclick = function () {
-      cFmt = b.dataset.f;
-      document.querySelectorAll(".c-fmt").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
-      cert();
-    };
-  });
-  document.getElementById("c-download").onclick = function () {
-    var btn = this;
-    if (!window.html2canvas) { btn.textContent = "Не удалось загрузить — сделайте скриншот"; return; }
-    btn.textContent = "Готовлю картинку…";
-    html2canvas(document.getElementById("cert"), { scale: 2, onclone: function (d) { var e = d.getElementById("cert"); e.style.boxShadow = "none"; e.style.borderRadius = "0"; } }).then(function (canvas) {
-      var a = document.createElement("a");
-      a.download = "Сертификат Finpark — " + (cName.value.trim() || "сотрудник") + ".png";
-      a.href = canvas.toDataURL("image/png"); a.click();
-      btn.textContent = "Скачать картинку сертификата";
-    }).catch(function () { btn.textContent = "Не получилось — сделайте скриншот"; });
-  };
-  cert();
 </script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 </body>
 </html>
