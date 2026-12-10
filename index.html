@@ -166,6 +166,7 @@ p{margin:0}
 .cert-name{margin-top:.8cqw;font-family:var(--display);font-weight:800;font-size:6.2cqw;line-height:1.1;color:#2ea82a;border-bottom:2px solid var(--cink);padding:0 4cqw .6cqw;max-width:100%;overflow-wrap:anywhere}
 .cert-text{margin-top:1.6cqw;font-size:1.9cqw;opacity:.75}
 .cert-course{margin-top:.4cqw;font-family:var(--display);font-weight:800;font-size:3.3cqw;line-height:1.2}
+.cert-sub{margin-top:.2cqw;font-size:1.8cqw;opacity:.75}
 .cert-fmt{margin-top:.8cqw;font-size:2cqw;font-weight:700}
 .cert-gift{margin-top:1.8cqw;font-size:1.9cqw;color:#c8102e}
 .cert-bottom{margin-top:auto;align-self:stretch;display:flex;justify-content:space-between;align-items:flex-end;text-align:left}
@@ -203,7 +204,7 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
     <div>
       <div class="brand">Finpark</div>
       <h1>Подарите команде не <s>очередной сувенир</s>, а <em>финансовую грамотность</em></h1>
-      <p class="lead">Обучение для сотрудников: как в компании появляются и теряются деньги, откуда берётся прибыль и почему собственник принимает те решения, которые принимает. Ваша команда начнёт смотреть на бизнес вашими глазами.</p>
+      <p class="lead">Курс «Деньги под контролем» для сотрудников: как в компании появляются и теряются деньги, откуда берётся прибыль и почему собственник принимает те решения, которые принимает. Ваша команда начнёт смотреть на бизнес вашими глазами.</p>
       <div class="prices">
         <div><b>10 000 ₸</b><span>онлайн в записи, за сотрудника</span></div>
         <div><b>50 000 ₸</b><span>офлайн в Астане, январь</span></div>
@@ -278,7 +279,8 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
 <section class="prog" id="program">
   <div class="wrap">
     <div class="eyebrow">Программа</div>
-    <h2>«Личные финансы и финансы для бизнеса простым языком»</h2>
+    <h2>Курс «Деньги под контролем»</h2>
+    <p class="muted" style="margin-top:10px;font-size:19px">Личные финансы и финансы бизнеса простым языком — на живых кейсах</p>
     <div class="modules">
       <div class="mod">
         <span class="tag">Блок 1 · Деньги</span>
@@ -350,7 +352,8 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
           <div class="cert-for">настоящий сертификат подтверждает, что</div>
           <div class="cert-name" id="c-name-out">Айгерим</div>
           <div class="cert-text">проходит обучение</div>
-          <div class="cert-course">«Личные финансы и финансы для бизнеса простым языком»</div>
+          <div class="cert-course">«Деньги под контролем»</div>
+          <div class="cert-sub">личные финансы и финансы бизнеса простым языком</div>
           <div class="cert-fmt" id="c-fmt-out">Онлайн-курс в записи · 4 блока</div>
           <div class="cert-gift">С Новым 2027 годом! Подарок от: <b id="c-company-out">Команда «Ваша компания»</b></div>
           <div class="cert-bottom">
@@ -465,7 +468,7 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
     var f = fmt(), sum = n * PRICES[f];
     document.getElementById("det").textContent = NAMES[f] + " · " + n + " " + plural(n) + " × " + money(PRICES[f]);
     document.getElementById("sum").textContent = money(sum);
-    var text = "Здравствуйте! Хочу подарить команде обучение по финансовой грамотности. Формат: " + NAMES[f] + ". Сотрудников: " + n + ". Сумма: " + money(sum) + ".";
+    var text = "Здравствуйте! Хочу подарить команде курс «Деньги под контролем». Формат: " + NAMES[f] + ". Сотрудников: " + n + ". Сумма: " + money(sum) + ".";
     var url = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
     document.querySelectorAll(".js-wa").forEach(function (a) { a.href = url; });
   }
