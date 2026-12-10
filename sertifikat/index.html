@@ -30,9 +30,12 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(24px,3.5vw,32px);m
 input,textarea{border-radius:12px;border:2px solid rgba(255,255,255,.25);background:var(--navy);color:var(--ink);font:inherit;font-size:16px;padding:10px 12px;min-width:0;width:100%}
 textarea{min-height:150px;resize:vertical;line-height:1.5}
 input:focus,textarea:focus{outline:none;border-color:var(--green)}
-.seg{display:flex;border:2px solid rgba(255,255,255,.25);border-radius:12px;overflow:hidden}
-.seg button{flex:1;border:0;background:transparent;color:var(--ink);font-family:var(--display);font-weight:700;font-size:14px;cursor:pointer;padding:12px 10px}
-.seg button[aria-pressed="true"]{background:var(--green);color:var(--navy)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seg button{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:10px;text-align:left;border:2px solid rgba(255,255,255,.25);border-radius:12px;background:transparent;color:var(--ink);font-family:var(--display);font-weight:800;font-size:15px;cursor:pointer;padding:12px}
+.seg button small{grid-column:2;font-family:var(--body);font-weight:600;font-size:12px;color:var(--muted)}
+.seg .dot{grid-row:span 2;width:20px;height:20px;border-radius:50%;border:2px solid rgba(255,255,255,.5)}
+.seg button[aria-pressed="true"]{border-color:var(--green);background:rgba(63,201,58,.12)}
+.seg button[aria-pressed="true"] .dot{border-color:var(--green);background:radial-gradient(circle,var(--green) 0 45%,transparent 50%)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--green);color:#0b1a0b;font-family:var(--display);font-weight:800;font-size:16px;border:0;border-radius:12px;padding:14px 18px;cursor:pointer}
 .btn:hover{background:#4fe04a}
 .btn.small{font-size:14px;padding:10px 14px;background:transparent;color:var(--ink);border:2px solid rgba(255,255,255,.3)}
@@ -97,10 +100,10 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
         <span class="hint">«С Новым 2027 годом! Подарок от: …»</span>
       </div>
       <div class="field">
-        <span class="flabel">Формат</span>
-        <div class="seg" role="group" aria-label="Формат обучения">
-          <button type="button" class="fmt" data-f="online" aria-pressed="true">Онлайн</button>
-          <button type="button" class="fmt" data-f="offline" aria-pressed="false">Офлайн</button>
+        <span class="flabel">Онлайн или офлайн? Выберите одно</span>
+        <div class="seg" role="radiogroup" aria-label="Онлайн или офлайн">
+          <button type="button" class="fmt" data-f="online" aria-pressed="true"><span class="dot" aria-hidden="true"></span>Онлайн<small>в записи</small></button>
+          <button type="button" class="fmt" data-f="offline" aria-pressed="false"><span class="dot" aria-hidden="true"></span>Офлайн<small>Астана, январь</small></button>
         </div>
       </div>
       <div class="field">
