@@ -139,6 +139,41 @@ p{margin:0}
 .final .wrap{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
 .final h2{max-width:18em}
 .final p{margin-top:10px;color:var(--muted);font-size:18px}
+/* Глазами сотрудника */
+.emp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 36px;margin-top:36px}
+.emp-item{display:flex;flex-direction:column;gap:8px;border-top:1px solid rgba(255,255,255,.18);padding-top:18px}
+.emp-n{font-family:var(--display);font-weight:900;color:var(--green);font-size:15px;letter-spacing:.06em}
+.emp-item h3{font-size:20px;font-weight:800;line-height:1.3}
+.emp-item p{color:var(--muted);font-size:16px}
+/* Сертификат */
+.cert-sec{background:var(--navy-2)}
+.cert-tools{display:flex;flex-wrap:wrap;gap:16px 20px;margin-top:28px;align-items:flex-end}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1 1 220px}
+.field label,.flabel{font-family:var(--display);font-weight:700;font-size:14px}
+.field input{height:48px;border-radius:12px;border:2px solid rgba(255,255,255,.25);background:var(--navy);color:var(--ink);font:inherit;font-size:17px;padding:0 14px;min-width:0}
+.field input:focus{border-color:var(--green)}
+.seg{display:flex;border:2px solid rgba(255,255,255,.25);border-radius:12px;overflow:hidden;height:48px}
+.seg button{flex:1;border:0;background:transparent;color:var(--ink);font-family:var(--display);font-weight:700;font-size:15px;cursor:pointer;padding:0 16px}
+.seg button[aria-pressed="true"]{background:var(--green);color:var(--navy)}
+.cert-wrap{margin-top:28px;overflow-x:auto;padding-bottom:6px}
+.cert{--paper:#fffdf6;--cink:#1b2560;width:100%;max-width:880px;margin:0 auto;aspect-ratio:1.414/1;background:var(--paper);color:var(--cink);padding:18px;border-radius:6px;box-shadow:0 30px 70px -25px rgba(0,0,0,.7);container-type:inline-size}
+.cert-in{height:100%;border:3px double var(--cink);padding:4.5cqw 6cqw;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;background:radial-gradient(circle at 100% 0,rgba(63,201,58,.12),transparent 30%),radial-gradient(circle at 0 100%,rgba(200,16,46,.08),transparent 30%)}
+.cert-top{align-self:stretch;display:flex;justify-content:space-between;align-items:center}
+.cert-brand{font-family:var(--display);font-weight:800;color:#2ea82a;font-size:3.4cqw}
+.cert-no{font-family:var(--display);font-weight:600;font-size:1.6cqw;letter-spacing:.08em;opacity:.7}
+.cert-kind{margin-top:2.2cqw;font-family:var(--display);font-weight:900;font-size:5cqw;letter-spacing:.02em;text-transform:uppercase;line-height:1}
+.cert-for{margin-top:2.4cqw;font-size:1.9cqw;opacity:.75}
+.cert-name{margin-top:.8cqw;font-family:var(--display);font-weight:800;font-size:6.2cqw;line-height:1.1;color:#2ea82a;border-bottom:2px solid var(--cink);padding:0 4cqw .6cqw;max-width:100%;overflow-wrap:anywhere}
+.cert-text{margin-top:1.6cqw;font-size:1.9cqw;opacity:.75}
+.cert-course{margin-top:.4cqw;font-family:var(--display);font-weight:800;font-size:3.3cqw;line-height:1.2}
+.cert-fmt{margin-top:.8cqw;font-size:2cqw;font-weight:700}
+.cert-gift{margin-top:1.8cqw;font-size:1.9cqw;color:#c8102e}
+.cert-bottom{margin-top:auto;align-self:stretch;display:flex;justify-content:space-between;align-items:flex-end;text-align:left}
+.sign{display:flex;flex-direction:column;border-top:1.5px solid var(--cink);padding-top:.6cqw;min-width:0}
+.sign-name{font-family:var(--display);font-weight:700;font-size:2cqw}
+.sign-role{font-size:1.45cqw;opacity:.75}
+.seal{width:11cqw;height:11cqw;border-radius:50%;background:#2ea82a;color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:2.1cqw;line-height:1.05;text-align:center;box-shadow:0 0 0 .6cqw var(--paper),0 0 0 .9cqw #2ea82a;transform:rotate(-12deg)}
+.cert-actions{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:24px}
 footer{padding-block:28px;color:var(--muted);font-size:14px}
 .sticky{display:none}
 
@@ -170,7 +205,7 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
       <h1>Подарите команде не <s>очередной сувенир</s>, а <em>финансовую грамотность</em></h1>
       <p class="lead">Обучение для сотрудников: как в компании появляются и теряются деньги, откуда берётся прибыль и почему собственник принимает те решения, которые принимает. Ваша команда начнёт смотреть на бизнес вашими глазами.</p>
       <div class="prices">
-        <div><b>10 000 ₸</b><span>онлайн, за сотрудника</span></div>
+        <div><b>10 000 ₸</b><span>онлайн в записи, за сотрудника</span></div>
         <div><b>50 000 ₸</b><span>офлайн в Астане, январь</span></div>
       </div>
       <div class="hero-cta">
@@ -225,6 +260,21 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
   </div>
 </section>
 
+<section class="emp">
+  <div class="wrap">
+    <div class="eyebrow">Глазами сотрудника</div>
+    <h2>Почему сотрудник будет рад такому подарку</h2>
+    <div class="emp-grid">
+      <div class="emp-item"><span class="emp-n">01</span><h3>Это про его собственные деньги</h3><p>Первое, что он сделает после обучения, — разберёт свой бюджет: куда уходит зарплата, где утечки, как копить. Польза видна уже в первом месяце.</p></div>
+      <div class="emp-item"><span class="emp-n">02</span><h3>Навык, который ценят везде</h3><p>Человек, который понимает прибыль, маржу и денежный поток, сильнее в любой должности: в продажах, закупках, маркетинге, управлении. Это рост в карьере.</p></div>
+      <div class="emp-item"><span class="emp-n">03</span><h3>Наконец понятно, что происходит в компании</h3><p>Почему премии такие, почему режут бюджет, почему нельзя «просто нанять ещё людей». Меньше обид и догадок — больше понимания.</p></div>
+      <div class="emp-item"><span class="emp-n">04</span><h3>Не скучно</h3><p>Никакой сухой теории. Кейсы кофеен, кондитерских, автодилеров и КТЖ, задания на своих цифрах. На офлайне — деловая игра «Совет директоров», где он сам примеряет роль финдиректора.</p></div>
+      <div class="emp-item"><span class="emp-n">05</span><h3>Учит финансист №1 в Казахстане</h3><p>Жулдыз Шанайбаева — 1-е место в Казахстане по ACCA, основатель Finpark. Такое обучение человек вряд ли купил бы себе сам.</p></div>
+      <div class="emp-item"><span class="emp-n">06</span><h3>Знак, что в него вкладываются</h3><p>Подарок говорит: «Мы видим тебя в команде надолго и хотим, чтобы ты рос». Это ценнее любого сувенира.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="prog" id="program">
   <div class="wrap">
     <div class="eyebrow">Программа</div>
@@ -274,6 +324,49 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
   </div>
 </section>
 
+<section class="cert-sec" id="certificate">
+  <div class="wrap">
+    <div class="eyebrow">Подарочный сертификат</div>
+    <h2>Каждый сотрудник получает именной сертификат</h2>
+    <p class="muted" style="margin-top:12px;max-width:40em;font-size:18px">Его можно вручить на новогоднем корпоративе или отправить в WhatsApp. Впишите имя и название компании — посмотрите, как он будет выглядеть.</p>
+    <div class="cert-tools">
+      <div class="field"><label for="c-name">Имя сотрудника</label><input id="c-name" type="text" value="Айгерим" maxlength="40" autocomplete="off"></div>
+      <div class="field"><label for="c-company">От кого</label><input id="c-company" type="text" value="Команда «Ваша компания»" maxlength="50" autocomplete="off"></div>
+      <div class="field"><span class="flabel">Формат</span>
+        <div class="seg" role="group" aria-label="Формат обучения">
+          <button type="button" class="c-fmt" data-f="online" aria-pressed="true">Онлайн</button>
+          <button type="button" class="c-fmt" data-f="offline" aria-pressed="false">Офлайн</button>
+        </div>
+      </div>
+    </div>
+    <div class="cert-wrap">
+      <div class="cert" id="cert">
+        <div class="cert-in">
+          <div class="cert-top">
+            <span class="cert-brand">Finpark</span>
+            <span class="cert-no" id="c-no">№ 2027-0001</span>
+          </div>
+          <div class="cert-kind">Подарочный сертификат</div>
+          <div class="cert-for">настоящий сертификат подтверждает, что</div>
+          <div class="cert-name" id="c-name-out">Айгерим</div>
+          <div class="cert-text">проходит обучение</div>
+          <div class="cert-course">«Финансы бизнеса простым языком»</div>
+          <div class="cert-fmt" id="c-fmt-out">Онлайн-курс в записи · 4 блока</div>
+          <div class="cert-gift">С Новым 2027 годом! Подарок от: <b id="c-company-out">Команда «Ваша компания»</b></div>
+          <div class="cert-bottom">
+            <div class="sign"><span class="sign-name">Жулдыз Шанайбаева</span><span class="sign-role">основатель Finpark, ACCA 1-е место в Казахстане</span></div>
+            <div class="seal" aria-hidden="true"><span>FIN<br>PARK</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="cert-actions">
+      <button type="button" class="btn ghost" id="c-download">Скачать картинку сертификата</button>
+      <span class="muted" style="font-size:15px">Это пример. Сертификаты на всю команду подготовим после заявки.</span>
+    </div>
+  </div>
+</section>
+
 <section class="order" id="order">
   <div class="wrap">
     <div class="eyebrow">Форматы и цена</div>
@@ -285,7 +378,8 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
         <span class="name">Онлайн</span>
         <span class="price">10 000 ₸ <small>за сотрудника</small></span>
         <ul>
-          <li>Блоки 1–4 программы</li>
+          <li>Видеозаписи уроков, блоки 1–4 программы</li>
+          <li>Сотрудник смотрит в удобное время, в своём темпе</li>
           <li>Подходит для команд из любого города</li>
         </ul>
       </label>
@@ -319,7 +413,7 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
         Подарить команде
       </a>
     </div>
-    <p class="note">Кнопка откроет WhatsApp с готовым сообщением: формат, число сотрудников и сумма. Ответим, пришлём счёт на компанию и дату офлайн-группы.</p>
+    <p class="note">Кнопка откроет WhatsApp с готовым сообщением: формат, число сотрудников и сумма. Ответим в WhatsApp, всё обсудим и подберём дату офлайн-группы.</p>
   </div>
 </section>
 
@@ -360,7 +454,7 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
   // Номер WhatsApp Finpark для заявок, в международном формате
   var WA_NUMBER = "77474017313";
   var PRICES = { online: 10000, offline: 50000 };
-  var NAMES = { online: "Онлайн", offline: "Офлайн в Астане (январь)" };
+  var NAMES = { online: "Онлайн (в записи)", offline: "Офлайн в Астане (январь)" };
 
   var people = document.getElementById("people");
   function fmt() { return document.querySelector('input[name="fmt"]:checked').value; }
@@ -381,6 +475,36 @@ footer{padding-block:28px;color:var(--muted);font-size:14px}
   people.addEventListener("blur", function () { people.value = Math.max(1, Math.min(500, parseInt(people.value, 10) || 1)); update(); });
   document.querySelectorAll('input[name="fmt"]').forEach(function (r) { r.addEventListener("change", update); });
   update();
+
+  // Сертификат
+  var cName = document.getElementById("c-name"), cCompany = document.getElementById("c-company"), cFmt = "online";
+  var FMT_TEXT = { online: "Онлайн-курс в записи · 4 блока", offline: "Офлайн-интенсив в Астане · январь 2027" };
+  function cert() {
+    document.getElementById("c-name-out").textContent = cName.value.trim() || "Имя сотрудника";
+    document.getElementById("c-company-out").textContent = cCompany.value.trim() || "Ваша компания";
+    document.getElementById("c-fmt-out").textContent = FMT_TEXT[cFmt];
+  }
+  cName.addEventListener("input", cert); cCompany.addEventListener("input", cert);
+  document.querySelectorAll(".c-fmt").forEach(function (b) {
+    b.onclick = function () {
+      cFmt = b.dataset.f;
+      document.querySelectorAll(".c-fmt").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+      cert();
+    };
+  });
+  document.getElementById("c-download").onclick = function () {
+    var btn = this;
+    if (!window.html2canvas) { btn.textContent = "Не удалось загрузить — сделайте скриншот"; return; }
+    btn.textContent = "Готовлю картинку…";
+    html2canvas(document.getElementById("cert"), { scale: 2, backgroundColor: null }).then(function (canvas) {
+      var a = document.createElement("a");
+      a.download = "Сертификат Finpark — " + (cName.value.trim() || "сотрудник") + ".png";
+      a.href = canvas.toDataURL("image/png"); a.click();
+      btn.textContent = "Скачать картинку сертификата";
+    }).catch(function () { btn.textContent = "Не получилось — сделайте скриншот"; });
+  };
+  cert();
 </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 </body>
 </html>
